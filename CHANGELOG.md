@@ -1,5 +1,9 @@
 # Subscription Manager Changelog
 
+## [Upcoming Bills Widget] - {PR_MERGE_DATE}
+
+- Added an Upcoming Bills widget for Root Search that lists your next bills, soonest first. Select a bill to open it.
+
 ## [Customization Improvements] - 2026-12-02
 
 - Added reusable custom services, custom categories, and custom lists.
