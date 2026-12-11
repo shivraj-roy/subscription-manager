@@ -118,6 +118,12 @@
       "title": "Upcoming Bills",
       "description": "Your next subscription bills, soonest first",
       "interval": "1h"
+    },
+    {
+      "name": "monthly-spend",
+      "title": "Monthly Spend",
+      "description": "This month's total, upcoming bills and yearly forecast",
+      "interval": "1h"
     }
   ],
   "preferences": [
