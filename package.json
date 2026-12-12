@@ -124,6 +124,12 @@
       "title": "Monthly Spend",
       "description": "This month's total, upcoming bills and yearly forecast",
       "interval": "1h"
+    },
+    {
+      "name": "spending-by-category",
+      "title": "Spending by Category",
+      "description": "How your monthly subscription spend splits across categories",
+      "interval": "1h"
     }
   ],
   "preferences": [
